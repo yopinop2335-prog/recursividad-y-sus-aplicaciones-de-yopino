@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursividad y sus Aplicaciones</title>
+    <style>
+        /* Estilos generales para el cuerpo de la página */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #27F5EE;
+            color: #000000;
+        }
+
+        /* Estilos para el encabezado */
+        header {
+            background-color: #000000;
+            color: white;
+            padding: 20px 20px;
+            text-align: center;
+        }
+
+        /* Estilos para el contenido principal de la página */
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Estilo para los títulos principales */
+        h1 {
+            color: #FFFFFF;
+        }
+        h2 {
+            color: #333;
+        }
+        /* Estilo para los párrafos */
+        p {
+            font-size: 1.1em;
+        }
+
+
+        /* Estilos para las listas sin formato */
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        /* Espaciado entre elementos de la lista */
+        li {
+            margin: 10px 0;
+        }
+
+        /* Estilo para las secciones de imágenes (con ejemplos visuales) */
+        .image-section {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        /* Estilo para los lienzos donde se dibujan las visualizaciones */
+        canvas {
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera de la página con un título principal -->
+    <header>
+        <h1>La Recursividad y sus Aplicaciones</h1>
+        <p>Pagina para la planificacion que se tiene en todos los aspectos
+de la recursividad.</p>
+    </header>
+
+    <!-- Contenedor principal donde se colocará el contenido -->
+    <div class="container">
+        <!-- Sección explicando qué es la recursividad -->
+        <section>
+            <h2>¿Qué es la Recursividad?</h2>
+            <p>La recursividad es una técnica de programación en la cual una función se llama 
+a sí misma para resolver un problema. A través de la recursión, un problema complejo se 
+puede dividir en subproblemas más simples, y la solución de estos subproblemas se usa 
+para resolver el problema original.</p>
+        </section>
+
+        <!-- Sección que describe algunas aplicaciones comunes de la recursividad -->
+        <section>
+            <h2>Aplicaciones Comunes de la Recursividad</h2>
+            <ul>
+                <li><strong>Ordenamiento de datos:</strong> Algoritmos como el QuickSort y el MergeSort utilizan recursividad para dividir el conjunto de datos y ordenarlos.</li>
+                <li><strong>Recorridos de árboles:</strong> Muchas estructuras de datos, como los árboles binarios, se recorren de manera recursiva para realizar operaciones como búsqueda, inserción o eliminación de nodos.</li>
+                <li><strong>Problemas matemáticos:</strong> La recursividad se usa para resolver problemas como la serie de Fibonacci o la factorización de números.</li>
+                <li><strong>Backtracking:</strong> Algoritmos como los utilizados para resolver problemas de laberintos o puzzles (por ejemplo, el Sudoku) a menudo emplean recursión.</li>
+            </ul>
+        </section>
+
+       <section>
+            <h2>¿Qué son los procedimientos recursivos</h2>
+            <ul>
+          Un procedimiento recursivo es una técnica en programación donde una función o 
+procedimiento se llama a sí misma para resolver un problema. Es decir, en vez 
+de resolver el problema de una sola vez, el procedimiento resuelve versiones más
+pequeñas o más simples del mismo problema, hasta alcanzar un caso base que termine la recursión.
+            </ul>
+            <ul>
+Los procedimientos recursivos se componen de dos partes esenciales:
+<li><strong>Caso base:</strong>
+ Este es el caso que no requiere más recursión y que 
+simplemente retorna un valor. Es fundamental para evitar que la
+ recursión se ejecute indefinidamente.
+<li><strong>Llamada recursiva:</strong>
+ En esta parte, la función se llama a sí misma
+ con un argumento modificado, generalmente más cercano al caso base.
+</ul>
+        </section>
+
+  <section><h2> Características de la Recursividad</h2>
+ <ul>
+La recursividad es una técnica fundamental en la programación y 
+se caracteriza por ciertos aspectos clave que la definen.
+
+</ul>
+<ul>
+<li><strong>1. Llamada a sí misma:</strong>
+La característica más distintiva de un 
+procedimiento recursivo es que la función se llama 
+a sí misma dentro de su propio cuerpo. Esto le permite
+ descomponer un problema grande en versiones más pequeñas del mismo problema.
+</ul>
+<ul>
+<li><strong>2. Caso Base</strong>
+La recursividad siempre necesita un caso base,
+ que es la condición que detiene la recursión.
+ El caso base es esencial para evitar que la función se 
+llame a sí misma indefinidamente, lo que resultaría en un desbordamiento
+ de pila (stack overflow).
+El caso base define cuando la recursión debe terminar.
+</ul>
+<ul>
+<li><strong>3. División del Problema</strong>
+La recursividad permite dividir un problema en subproblemas más pequeños.
+ Cada llamada recursiva resuelve una parte del problema original, y las 
+respuestas de los subproblemas se combinan para resolver el problema general.
+Esto es lo que se llama un enfoque "divide y vencerás".
+</ul>
+  </section>
+
+ <section>
+ <section><h2>La complejidad computacional de los algoritmos recursivos </h2>
+ <ul>
+se refiere a la cantidad de recursos computacionales (tiempo y espacio)
+ que consume un algoritmo durante su ejecución. Esta complejidad depende
+ de cómo se organiza y resuelve el problema en cada llamada recursiva.
+</ul>
+<ul>
+Existen dos tipos principales de complejidad que se deben analizar para los algoritmos recursivos:
+<li><strong>Complejidad temporal: </strong>
+Cuánto tiempo tarda el algoritmo en ejecutarse.
+<li><strong>Complejidad espacial: </strong>
+ Cuánto espacio (memoria) utiliza el algoritmo.
+</ul>
+
+ </section>
+        <!-- Sección de ejemplos visuales -->
+        <section>
+            <h2>Ejemplos Visuales</h2>
+
+           <!-- Ejemplo visual de factorial -->
+            <div class="image-section">
+                <h3>factotrial</h3>
+                <p>El factorial (n!) es una operación matemática que consiste 
+en multiplicar un número entero positivo (n) por todos los enteros positivos que le 
+siguen hasta llegar a 1. Por ejemplo, 3! es 3 × 2 × 1 = 6. El factorial de 0 (0!) se define como 1. </p>
+                <img src="img/factorial.png" />
+            </div>
+            
+            <!-- Ejemplo visual de la secuencia de Fibonacci -->
+            <div class="image-section">
+                <h3>Secuencia de Fibonacci</h3>
+                <p>La secuencia de Fibonacci se genera sumando los dos números anteriores. Cada número es la suma de los dos anteriores en la secuencia.</p>
+                <img src="img/fibonaci.png" />
+            </div>
+
+            <!-- Ejemplo visual de las Torres de Hanoi -->
+            <div class="image-section">
+                <h3>Torres de Hanoi</h3>
+                <p>Las Torres de Hanoi es un problema clásico donde se deben mover discos de un poste a otro, respetando ciertas reglas. El proceso es resuelto de forma recursiva.</p>
+                <img src="img/hanoi.png" />
+            </div>
+
+            <!-- Ejemplo visual de un fractal de Mandelbrot -->
+            <div class="image-section">
+                <h3>Fractal de Mandelbrot</h3>
+                <p>El conjunto de Mandelbrot es un famoso fractal que se genera mediante un algoritmo recursivo. Es una visualización de un conjunto complejo.</p>
+                 <img src="img/fractal.png" />
+            </div>
+        </section>
+<section>
+<h2>Concluciones</h2>
+            <ul>
+la recursividad en algunos momentos a la hora de la codificacion de cualquier codigo ayudando a que 
+este sea mas facil de comprender y mantener          
+            </ul>
+</section>
+    </div>
+
+<section>
+<h2>Referencias</h2>
+            <ul>
+[1]M.martinez."la recursividad en el entorno de la programacion"[en linea]recuperado de
+(https://www.google.com/search?sca_esv=eeb=factorial&source=lnm&fbs=AIIjpHwN_37zF6X
+2v4NWekzskccOhfyrckUo5PQdKSt4NqaWmKJbt4INF0U6ZiTgX44mw6z2h8iVZhHKfUJjP6T7kdQ1_7q0Yj2l
+wJsoP9ME1cQV45i-ke0GHJYjSCS0mMgRUBZ2ZV8N3b0Pkz-fvIPUoLXaONulu_akCWJk6-PRmm47wBzu-W7VY) 
+            </ul>
+<ul>
+[2]P.alvarez"movimientos recursivos en java"[en linea]recuperado de
+(https://www.google.com/search?q=fractal+de+mandelbrot&sca_esv=eeb513acb5fda04c&rlz=1C
+1ONGR_esUS1167US1167&udm=2&biw=1366&bih=641&sxsrf=AE3TifMwSfUk8RyS0OoMDpmQq2G2C_)
+</ul>
+<ul>
+[3]V.velasquez"el metodo fibonacci"[en linea]recuperado de
+(https://www.google.com/search?sca_esv=eeb513acb5fda04c&rlz=1C1ONGR_esUS1167US1167&
+sxsrf=AE3TifMAb-IDNvqf_hnTBVS2dIZN1omOQQ:1759456316331&q=secuencia+fibonacci+dibujo&uds
+=AOm0WdE2fekQnsyfYEw8JPYozOKzMP2JRncE9JygMzwi9OKBavSwQMWdYBqAMQpROnA7)
+</ul>
+<ul>
+[4]UNAM.srtmx "la complejidad de los archivos recursivos[en linea]recuperado de
+(https://www.google.com/search?sca_esv=eeb513acb5fda04c&rlz=1C1ONGR_esUS1167US1167&
+sxsrf=AE3TifMAb-IDNvqf_hnTBVS2dIZN1omOQQ:1759456316331&q=UNAM.ulnsrtx&uds
+=AOm0WdE2fekQnsyfYEw8JPYozOKzMP2JRncE9JygMzwi9OKBavSwQMWdYBjgdjhadbkjad)
+</ul>
+<ul>
+[5]K.mateos"la posibilidad de los algoritmos de java "[en linea ]recuperado de
+(https://www.google.com/search?sca_esv=eeb513acb5fda04c&rlz=1C1ONGR_esUS1167US1167&sx
+srf=AE3TifNSzP_20zIwWQfPj_Us_1Ha6H0ZiQ:1759456307199&udm=2&fbs=AIIjpHx4nJjfGojPVHhEA
+CUHPiMQht6_BFq6vBIoFFRK7qchKBv8IM7dq8CEqHDU3BN7lbmYnvYQ6rIhpD6d6bj_VyqCBSP10rKax6MZtE)
+</ul>
+<ul>
+[6]T.marcial"en java.html y otras"[en linea recuperado de
+(https://www.google.com/search?q=gatos&rlz=1C1ONGR_esUS1167US1167&oq=gatos&gs_lcrp=Eg
+ZjaHJvbWUqEwgAEAAYgwEY4wIYsQMYyQMYgAQyEwgAEAAYgwEY4wIYsQMYyQMYgAQyEAgBEC4YgwEYsQMYyQMYgAQ)
+</ul>
+</section>
+
+
+</body>
+</html>
+
